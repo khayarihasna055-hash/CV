@@ -1,0 +1,80 @@
+body {
+  background: #f2f2f2;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.cv {
+  width: 900px;
+  margin: 30px auto;
+  display: flex;
+  background: #fff;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+/* LEFT */
+.left {
+  width: 32%;
+  background: #7a2e3a; /* rouge élégant */
+  color: white;
+  padding: 30px;
+}
+
+.left h1 {
+  font-size: 28px;
+  margin-bottom: 5px;
+}
+
+.left h1 span {
+  font-weight: 300;
+}
+
+.job {
+  font-style: italic;
+  margin-bottom: 30px;
+}
+
+.left h2 {
+  margin-top: 25px;
+  font-size: 16px;
+  border-bottom: 1px solid rgba(255,255,255,0.5);
+  padding-bottom: 5px;
+}
+
+.left p {
+  font-size: 14px;
+  margin: 6px 0;
+}
+
+/* RIGHT */
+.right {
+  width: 68%;
+  padding: 30px;
+}
+
+.right h2 {
+  color: #7a2e3a;
+  font-size: 18px;
+  border-bottom: 2px solid #7a2e3a;
+  margin-bottom: 15px;
+}
+
+.item {
+  margin-bottom: 18px;
+  padding-left: 15px;
+  border-left: 3px solid #7a2e3a;
+}
+
+.item h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.item p {
+  margin: 5px 0 0;
+  font-size: 14px;
+}
+
+.date {
+  font-size: 13px;
+  color: gray;
+}
